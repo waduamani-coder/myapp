@@ -57,3 +57,25 @@
   background-color: deeppink;
   
 }
+.Notfound{
+  font-size: 65px;
+  color: crimson;
+  font-weight: 900;
+}
+nav{
+  background-color: aqua;
+  padding: 20px;
+}
+.navlinks{
+  margin: 10px;
+  text-decoration: none;
+  font-size: 25px;
+  background-color: darkgray;
+  padding: 8px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+.navlinks:hover{
+  background-color: bisque;
+  color: white;
+}
